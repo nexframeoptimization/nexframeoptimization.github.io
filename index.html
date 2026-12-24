@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NexFrame for Windows</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="grid" aria-hidden="true"></div>
+<div id="glow" aria-hidden="true"></div>
+
+<nav class="wrap" aria-label="Main">
+  <a href="#top"><img src="images/logo.png" alt="NexFrame"></a>
+  <div>
+    <a href="#features">Features</a>
+    <a href="#premium">Premium</a>
+    <a href="#questions">Questions</a>
+    <a class="btn small" href="https://github.com/nexframeoptimization/NexFrame-Download/releases/latest/download/NexFrame-Installer.exe" target="_blank" rel="noopener">Download</a>
+  </div>
+</nav>
+
+<main class="wrap">
+  <header id="top">
+    <p class="kicker">Performance app for Windows 10 and 11</p>
+    <h1>Own every <em>frame.</em></h1>
+    <p class="lead">Tune your PC for the match. Cut what slows it down, push its power when you want, and check the result with your own FPS.</p>
+    <div class="row">
+      <a class="btn" href="https://github.com/nexframeoptimization/NexFrame-Download/releases/latest/download/NexFrame-Installer.exe" target="_blank" rel="noopener">Download for Windows</a>
+      <a class="btn ghost" href="#features">See the features</a>
+    </div>
+    <canvas id="trace" aria-hidden="true"></canvas>
+  </header>
+
+  <div class="ticker" aria-hidden="true"><div>
+    <span>FPS test</span><span>1% lows</span><span>Extreme mode</span><span>Game profiles</span><span>Ping and jitter</span><span>Background apps</span><span>Raw mouse feel</span>
+    <span>FPS test</span><span>1% lows</span><span>Extreme mode</span><span>Game profiles</span><span>Ping and jitter</span><span>Background apps</span><span>Raw mouse feel</span>
+  </div></div>
+
+  <section id="features">
+    <h2 class="reveal">Built for performance</h2>
+    <p class="sub reveal">Your whole setup in one place, ready before the match starts.</p>
+    <div class="grid">
+    <article class="card spot reveal">
+      <h3>Tweaks</h3>
+      <p>Windows gaming settings. Each one says what it changes and can be switched back.</p>
+    </article>
+    <article class="card spot reveal">
+      <h3>FPS test</h3>
+      <p>Measure average FPS and 1% lows before and after your changes.</p>
+    </article>
+    <article class="card spot reveal">
+      <h3>PC check</h3>
+      <p>Screen refresh rate, memory, drive space and startup apps at a glance.</p>
+    </article>
+    <article class="card spot reveal">
+      <h3>Network test</h3>
+      <p>Ping, jitter and packet loss, explained in plain words.</p>
+    </article>
+    <article class="card spot reveal">
+      <h3>Game profiles <small>Premium</small></h3>
+      <p>A separate set of settings for each game, applied when you play.</p>
+    </article>
+    <article class="card spot reveal">
+      <h3>Cleanup <small>Premium</small></h3>
+      <p>Remove leftover files and close background apps before a match.</p>
+    </article>
+    </div>
+  </section>
+
+  <section>
+    <div class="extreme spot reveal">
+      <div>
+        <h2>Extreme mode</h2>
+        <p>One switch for a high-power plan of its own, so your PC stops holding back to save energy. It uses more electricity and runs warmer. Switch it off and your old plan comes back.</p>
+      </div>
+      <span>Premium</span>
+    </div>
+  </section>
+
+  <section>
+    <h2 class="reveal">Check it for yourself</h2>
+    <p class="sub reveal">Keep a change only when your own numbers say it helps.</p>
+    <ol class="steps">
+    <li class="reveal"><span>01</span><h3>Measure</h3><p>Run the FPS test in your game and keep the result.</p></li>
+    <li class="reveal"><span>02</span><h3>Change</h3><p>Switch on what you want. Your old settings are saved.</p></li>
+    <li class="reveal"><span>03</span><h3>Compare</h3><p>Test again. Switch off anything that did not help.</p></li>
+    </ol>
+  </section>
+
+  <section id="premium">
+    <h2 class="reveal">Free and Premium</h2>
+    <p class="sub reveal">Free to download. Premium is one payment of €5.99, with no subscription.</p>
+    <div class="grid two">
+      <article class="card spot reveal">
+        <h3 class="plan">Free</h3>
+        <p class="price">€0</p>
+        <ul><li>Windows tweaks, with undo</li><li>FPS test and PC check</li><li>Startup apps manager</li><li>Network test</li><li>GPU guide</li><li>Backup and restore</li><li>A profile for one game</li></ul>
+      </article>
+      <article class="card spot paid reveal">
+        <svg class="crown" viewBox="0 0 28 28" aria-hidden="true"><path d="M2 7l6 5 6-10 6 10 6-5-3 14H5zM5 23h18v3H5z"/></svg>
+        <h3 class="plan">Premium</h3>
+        <p class="price">€5.99 <span>once</span></p>
+        <ul><li>Everything in Free</li><li>One-click boost</li><li>A profile for every game</li><li>One-click game settings</li><li>Advanced tweaks and Extreme mode</li><li>Close background apps</li><li>Storage cleanup</li></ul>
+      </article>
+    </div>
+    <p class="note reveal">Sign in inside NexFrame, then press Get Premium. It belongs to your account and works on one PC at a time. <a href="refunds.html">14-day refunds</a>.</p>
+  </section>
+
+  <section id="questions">
+    <h2 class="reveal">Questions</h2>
+    <details class="spot reveal"><summary>How much more FPS will I get?</summary><p>It depends on your PC and your games, so we do not promise a number. The FPS test shows you the result on your own PC.</p></details>
+    <details class="spot reveal"><summary>Can I undo the changes?</summary><p>Yes. NexFrame saves the old value before it changes a setting.</p></details>
+    <details class="spot reveal"><summary>Does it switch off Windows Defender?</summary><p>No. NexFrame has no switch for that.</p></details>
+    <details class="spot reveal"><summary>How do I move Premium to a new PC?</summary><p>Sign out on the old PC, then sign in on the new one. If the old PC no longer works, email us and we will free it.</p></details>
+    <details class="spot reveal"><summary>Which Windows do I need?</summary><p>Windows 10 or Windows 11. A few settings exist only on Windows 11.</p></details>
+  </section>
+
+  <section id="download">
+    <div class="card spot cta reveal">
+      <h2>NexFrame for Windows</h2>
+      <p>An early version, about 50 MB. It is not code signed yet, so Windows may show a blue warning. Choose "More info", then "Run anyway".</p>
+      <a class="btn" href="https://github.com/nexframeoptimization/NexFrame-Download/releases/latest/download/NexFrame-Installer.exe" target="_blank" rel="noopener">Download for Windows</a>
+    </div>
+  </section>
+</main>
+
+<footer class="wrap">
+  <p class="links"><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="refunds.html">Refunds</a><a href="mailto:nexframeoptimization@gmail.com">nexframeoptimization@gmail.com</a></p>
+  NexFrame. Windows is a trademark of Microsoft. NexFrame is not affiliated with Microsoft.
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
