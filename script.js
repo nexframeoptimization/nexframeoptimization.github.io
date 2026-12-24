@@ -35,8 +35,8 @@ if ('IntersectionObserver' in window) {
 }
 
 // Decoration under the headline: a moving frame-time style line (not a measurement)
-const trace = document.getElementById('trace');
-const pen = trace.getContext('2d');
+const trace = document.getElementById('trace');   // only the home page has it
+const pen = trace && trace.getContext('2d');
 
 function draw(time) {
   const ratio = devicePixelRatio || 1, w = trace.clientWidth, h = trace.clientHeight;
@@ -64,4 +64,4 @@ function draw(time) {
   pen.stroke();
   if (!calm) requestAnimationFrame(draw);
 }
-requestAnimationFrame(draw);
+if (trace) requestAnimationFrame(draw);

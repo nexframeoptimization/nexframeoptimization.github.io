@@ -155,15 +155,55 @@ h1 em{font-style:inherit;color:var(--blue);text-shadow:0 0 36px rgba(47,116,255,
   .grid.two .card:not(.paid){zoom:.88}
 }
 
-/* Weekly giveaway banner */
-section.give{text-align:center;margin:40px 0;padding:44px 24px;border-radius:24px;border:1px solid #8A4A14;
-  background:linear-gradient(150deg,#2A170B,#11151D 65%);box-shadow:0 0 40px rgba(255,154,47,.18);transition:box-shadow .35s,translate .35s,opacity .8s}
-section.give:hover{translate:0 -4px;box-shadow:0 16px 60px rgba(255,154,47,.4)}
-.give .gift{font-size:44px;line-height:1;margin-bottom:14px}
-.give h2{margin-bottom:10px}
-.give p{color:#E3C9B4;max-width:520px;margin-left:auto;margin-right:auto}
+/* Weekly giveaway, first thing on the page */
+.give{position:relative;isolation:isolate;display:flex;align-items:center;gap:22px;flex-wrap:wrap;margin-top:6px;padding:22px 26px;border-radius:22px;
+  border:2px solid transparent;overflow:hidden;
+  background:linear-gradient(120deg,#33190A,#1A100C 55%,#15131C) padding-box,
+    conic-gradient(from var(--turn),#8A4A14,#FFC466,#FF7A1A,#8A4A14,#FFC466,#8A4A14) border-box;
+  animation:spin 4s linear infinite,warm 2.6s ease-in-out infinite;transition:translate .35s}
+.give:hover{translate:0 -4px}
+@property --turn{syntax:"<angle>";inherits:false;initial-value:0deg}
+@keyframes spin{to{--turn:360deg}}
+@keyframes warm{0%,100%{box-shadow:0 0 24px rgba(255,154,47,.25)}50%{box-shadow:0 0 56px rgba(255,154,47,.55)}}
+.give::after{content:"";position:absolute;inset:0;z-index:-1;translate:-120% 0;animation:sweep 4.5s ease-in-out infinite;
+  background:linear-gradient(110deg,transparent 40%,rgba(255,227,176,.18) 50%,transparent 60%)}
+@keyframes sweep{55%,100%{translate:120% 0}}
+.give .gift{font-size:52px;line-height:1;animation:shake 2.6s ease-in-out infinite}
+@keyframes shake{0%,70%,100%{rotate:0deg;scale:1}76%{rotate:-14deg;scale:1.15}82%{rotate:12deg}88%{rotate:-7deg}94%{rotate:3deg}}
+.give .words{flex:1;min-width:240px;text-align:left}
+.give h2{font-size:clamp(24px,3.6vw,34px);text-align:left;margin:2px 0 4px}
+.give h2 em{color:#FFC466}
+.give .words p{color:#E3C9B4;font-size:15px}
 .give strong{color:#fff}
-.give .btn{margin-top:22px}
-.btn.discord{background:#5865F2;border-color:#5865F2}
-.btn.discord:hover{background:#6D79F6;box-shadow:0 10px 30px rgba(88,101,242,.5)}
-@media (prefers-reduced-motion:reduce){section.give:hover{translate:none}}
+.give .live{display:flex;align-items:center;gap:8px;font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:#FFC466}
+.give .live i{width:8px;height:8px;border-radius:50%;background:#FF7A1A;animation:blink 1.4s ease-in-out infinite}
+@keyframes blink{50%{opacity:.25;scale:.7}}
+.btn.gold,.btn.gold:not(.ghost):not(.small){background:#FF9A2F;border-color:#FFC466;color:#1E0E02;font-size:17px;padding:15px 38px;box-shadow:0 0 26px rgba(255,154,47,.55)}
+.btn.gold:hover{background:#FFC466;box-shadow:0 10px 34px rgba(255,154,47,.7)}
+.btn.discord,.btn.discord:not(.ghost):not(.small){background:#5865F2;border-color:#5865F2;box-shadow:0 0 26px rgba(88,101,242,.45)}
+.btn.discord:hover{background:#6D79F6}
+
+/* Download and thank-you pages */
+.get{padding-top:34px;padding-bottom:60px;text-align:center}
+.box{max-width:620px;margin:0 auto}
+.card.box{padding:44px 28px}
+.get h1{font-size:clamp(32px,6vw,52px);margin-bottom:10px}
+.icon{width:76px;height:76px;margin:0 auto 20px;border-radius:50%;display:grid;place-items:center;font-size:34px;font-weight:800;
+  background:var(--blue);box-shadow:0 0 36px rgba(47,116,255,.6);animation:float 2.4s ease-in-out infinite}
+.icon.ok{background:#1FA862;box-shadow:0 0 36px rgba(31,168,98,.6);animation:pop .6s ease}
+@keyframes float{50%{translate:0 6px}}
+@keyframes pop{from{scale:.2;opacity:0}70%{scale:1.15}}
+.file{font-size:20px;font-weight:800;margin-bottom:4px}
+.meta{color:var(--muted);font-size:14px;margin-bottom:24px}
+.btn.big{font-size:19px;padding:18px 70px}
+.small-note{color:var(--muted);font-size:13px;margin-top:16px}
+.small-note a,.again a{color:#7FA9FF}
+.next{list-style:none;max-width:620px;margin:10px auto 0;display:grid;gap:14px;text-align:left}
+.next li{display:flex;gap:18px;align-items:flex-start;padding:20px 22px}
+.next b{flex:none;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:var(--blue)}
+.next p{color:var(--muted);font-size:15px}
+.next strong{color:var(--text)}
+.again{color:var(--muted);margin:26px 0 20px}
+.get .row{justify-content:center;display:flex}
+@media (max-width:600px){.give{justify-content:center}.give .words,.give h2{text-align:center}.give .live{justify-content:center}.btn.big{padding:17px 48px}}
+@media (prefers-reduced-motion:reduce){.give,.give::after,.give .gift,.give .live i,.icon{animation:none}.give::after{display:none}}
