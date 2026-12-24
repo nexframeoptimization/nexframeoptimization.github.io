@@ -154,3 +154,16 @@ h1 em{font-style:inherit;color:var(--blue);text-shadow:0 0 36px rgba(47,116,255,
   .grid.two{grid-template-columns:.82fr 1fr;align-items:center}
   .grid.two .card:not(.paid){zoom:.88}
 }
+
+/* Weekly giveaway banner */
+section.give{text-align:center;margin:40px 0;padding:44px 24px;border-radius:24px;border:1px solid #8A4A14;
+  background:linear-gradient(150deg,#2A170B,#11151D 65%);box-shadow:0 0 40px rgba(255,154,47,.18);transition:box-shadow .35s,translate .35s,opacity .8s}
+section.give:hover{translate:0 -4px;box-shadow:0 16px 60px rgba(255,154,47,.4)}
+.give .gift{font-size:44px;line-height:1;margin-bottom:14px}
+.give h2{margin-bottom:10px}
+.give p{color:#E3C9B4;max-width:520px;margin-left:auto;margin-right:auto}
+.give strong{color:#fff}
+.give .btn{margin-top:22px}
+.btn.discord{background:#5865F2;border-color:#5865F2}
+.btn.discord:hover{background:#6D79F6;box-shadow:0 10px 30px rgba(88,101,242,.5)}
+@media (prefers-reduced-motion:reduce){section.give:hover{translate:none}}
