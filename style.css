@@ -249,3 +249,9 @@ nav a.dc img{height:18px;width:auto}
 .quick strong{color:var(--text)}
 .btn.join{display:inline-flex;align-items:center;gap:12px}
 .btn.join img{width:24px;height:auto;filter:brightness(0) invert(1)}
+
+/* thank-you page: content in the middle, footer at the bottom */
+body.full{display:flex;flex-direction:column;min-height:100vh;min-height:100svh}
+body.full>nav,body.full>main,body.full>footer{width:100%}
+body.full>main{flex:1;display:flex;flex-direction:column;justify-content:center;align-items:center;padding-block:40px}
+body.full .row{margin-top:44px}
