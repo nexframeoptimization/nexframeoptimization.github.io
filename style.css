@@ -207,3 +207,9 @@ h1 em{font-style:inherit;color:var(--blue);text-shadow:0 0 36px rgba(47,116,255,
 .get .row{justify-content:center;display:flex}
 @media (max-width:600px){.give{justify-content:center}.give .words,.give h2{text-align:center}.give .live{justify-content:center}.btn.big{padding:17px 48px}}
 @media (prefers-reduced-motion:reduce){.give,.give::after,.give .gift,.give .live i,.icon{animation:none}.give::after{display:none}}
+
+/* Discord logo in the menu */
+nav a.dc{display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:rgba(88,101,242,.14);transition:translate .3s,box-shadow .3s,background .3s}
+nav a.dc:hover{translate:0 -2px;background:rgba(88,101,242,.3);box-shadow:0 0 22px rgba(88,101,242,.6)}
+nav a.dc img{height:18px;width:auto}
+.give{margin-top:44px}
