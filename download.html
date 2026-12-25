@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Download NexFrame for Windows 10 and 11</title>
   <link rel="icon" type="image/png" href="images/app-icon.png">
-<link rel="stylesheet" href="style.css?v=8">
+<link rel="stylesheet" href="style.css?v=9">
 </head>
 <body>
 <div id="grid" aria-hidden="true"></div>
@@ -35,9 +35,37 @@
     </div>
   </section>
   <section class="card spot why">
-    <h2>Why does Windows show a blue box?</h2>
-    <p>NexFrame is new and not code signed yet, so Windows does not know the publisher. It shows this box for new apps like ours. The box on its own does not mean a virus was found.</p>
-    <p>We plan to fix this by getting the app signed. Until then, choose <b>More info</b>, then <b>Run anyway</b>. Only download NexFrame from this website or our Discord link.</p>
+    <h2>Seeing a blue box? Do this.</h2>
+    <p>NexFrame is new and not code signed yet, so Windows does not know the publisher. The blue box on its own does not mean a virus was found. We plan to fix this by getting the app signed.</p>
+    <div class="shots">
+      <figure>
+        <div class="win blue">
+          <h4>Windows protected your PC</h4>
+          <p>Microsoft Defender SmartScreen prevented an unrecognised app from starting.</p>
+          <p><span class="target link">More info<i class="arrow" aria-hidden="true"><svg viewBox="0 0 64 64"><path d="M8 8h30l-10 10 28 28-10 10-28-28L8 38z"/></svg></i></span></p>
+          <div class="btns"><span>Don't run</span></div>
+        </div>
+        <figcaption><b>1</b> Press <strong>More info</strong></figcaption>
+      </figure>
+      <figure>
+        <div class="win blue">
+          <h4>Windows protected your PC</h4>
+          <p>App: NexFrame-Installer.exe<br>Publisher: Unknown publisher</p>
+          <div class="btns"><span class="target">Run anyway<i class="arrow" aria-hidden="true"><svg viewBox="0 0 64 64"><path d="M8 8h30l-10 10 28 28-10 10-28-28L8 38z"/></svg></i></span><span>Don't run</span></div>
+        </div>
+        <figcaption><b>2</b> Press <strong>Run anyway</strong></figcaption>
+      </figure>
+      <figure>
+        <div class="win ask">
+          <div class="bar">User Account Control</div>
+          <h4>Do you want to allow this app from an unknown publisher to make changes to your device?</h4>
+          <p>package.exe (the NexFrame setup)</p>
+          <div class="btns"><span class="target">Yes<i class="arrow" aria-hidden="true"><svg viewBox="0 0 64 64"><path d="M8 8h30l-10 10 28 28-10 10-28-28L8 38z"/></svg></i></span><span>No</span></div>
+        </div>
+        <figcaption><b>3</b> After you press Install, press <strong>Yes</strong></figcaption>
+      </figure>
+    </div>
+    <p class="hint">These are drawings. Yours may look a little different. Only download NexFrame from this website or our Discord link.</p>
   </section>
   <ol class="trio">
     <li class="card spot"><b>1</b><h3>Download</h3><p>Press the button. The file lands in your Downloads folder.</p></li>
